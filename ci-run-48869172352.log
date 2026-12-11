@@ -1,0 +1,549 @@
+build	Set up job	﻿2026-12-11T20:28:37.0027622Z Current runner version: '2.338.2'
+build	Set up job	2026-12-11T20:28:37.0049076Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-11T20:28:37.0049864Z Hosted Compute Agent
+build	Set up job	2026-12-11T20:28:37.0050556Z Version: 20261111.635
+build	Set up job	2026-12-11T20:28:37.0051103Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-11T20:28:37.0051789Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-11T20:28:37.0052368Z Worker ID: {f85063b4-f6a4-4c53-a3be-5cedc721e61b}
+build	Set up job	2026-12-11T20:28:37.0052982Z Region: westus2
+build	Set up job	2026-12-11T20:28:37.0053490Z Cloud: Azure
+build	Set up job	2026-12-11T20:28:37.0053948Z ##[endgroup]
+build	Set up job	2026-12-11T20:28:37.0055084Z ##[group]Operating System
+build	Set up job	2026-12-11T20:28:37.0055615Z Ubuntu
+build	Set up job	2026-12-11T20:28:37.0056046Z 26.04.1
+build	Set up job	2026-12-11T20:28:37.0056583Z LTS
+build	Set up job	2026-12-11T20:28:37.0057028Z ##[endgroup]
+build	Set up job	2026-12-11T20:28:37.0057560Z ##[group]Runner Image
+build	Set up job	2026-12-11T20:28:37.0058066Z Image: ubuntu-26.04
+build	Set up job	2026-12-11T20:28:37.0058535Z Version: 20261129.15.1
+build	Set up job	2026-12-11T20:28:37.0059476Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-12-11T20:28:37.0061040Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+build	Set up job	2026-12-11T20:28:37.0061895Z ##[endgroup]
+build	Set up job	2026-12-11T20:28:37.0062927Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-11T20:28:37.0064504Z Contents: read
+build	Set up job	2026-12-11T20:28:37.0065003Z Metadata: read
+build	Set up job	2026-12-11T20:28:37.0065572Z Packages: read
+build	Set up job	2026-12-11T20:28:37.0066052Z ##[endgroup]
+build	Set up job	2026-12-11T20:28:37.0068105Z Secret source: Actions
+build	Set up job	2026-12-11T20:28:37.0068919Z Cache mode: write
+build	Set up job	2026-12-11T20:28:37.0069553Z Prepare workflow directory
+build	Set up job	2026-12-11T20:28:37.0331018Z Prepare all required actions
+build	Set up job	2026-12-11T20:28:37.0386393Z Getting action download info
+build	Set up job	2026-12-11T20:28:37.4164607Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-12-11T20:28:37.4837789Z Download action repository 'leanprover/lean-action@v1' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+build	Set up job	2026-12-11T20:28:37.7405561Z Getting action download info
+build	Set up job	2026-12-11T20:28:37.9468818Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+build	Set up job	2026-12-11T20:28:38.1035492Z Complete job name: build
+build	Checkout repository	﻿2026-12-11T20:28:38.1727399Z ##[group]Run actions/checkout@v4
+build	Checkout repository	2026-12-11T20:28:38.1728121Z with:
+build	Checkout repository	2026-12-11T20:28:38.1728493Z   repository: id5463/quadmiquel
+build	Checkout repository	2026-12-11T20:28:38.1731607Z   token: ***
+build	Checkout repository	2026-12-11T20:28:38.1731980Z   ssh-strict: true
+build	Checkout repository	2026-12-11T20:28:38.1732369Z   ssh-user: git
+build	Checkout repository	2026-12-11T20:28:38.1732745Z   persist-credentials: true
+build	Checkout repository	2026-12-11T20:28:38.1733150Z   clean: true
+build	Checkout repository	2026-12-11T20:28:38.1733517Z   sparse-checkout-cone-mode: true
+build	Checkout repository	2026-12-11T20:28:38.1733941Z   fetch-depth: 1
+build	Checkout repository	2026-12-11T20:28:38.1734298Z   fetch-tags: false
+build	Checkout repository	2026-12-11T20:28:38.1734661Z   show-progress: true
+build	Checkout repository	2026-12-11T20:28:38.1735032Z   lfs: false
+build	Checkout repository	2026-12-11T20:28:38.1735393Z   submodules: false
+build	Checkout repository	2026-12-11T20:28:38.1735765Z   set-safe-directory: true
+build	Checkout repository	2026-12-11T20:28:38.1736181Z   allow-unsafe-pr-checkout: false
+build	Checkout repository	2026-12-11T20:28:38.1736793Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.3634537Z Syncing repository: id5463/quadmiquel
+build	Checkout repository	2026-12-11T20:28:38.3636869Z ##[group]Getting Git version info
+build	Checkout repository	2026-12-11T20:28:38.3637846Z Working directory is '/home/runner/work/quadmiquel/quadmiquel'
+build	Checkout repository	2026-12-11T20:28:38.3639354Z [command]/usr/bin/git version
+build	Checkout repository	2026-12-11T20:28:38.3646345Z git version 2.56.1
+build	Checkout repository	2026-12-11T20:28:38.3664462Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.3676682Z Temporarily overriding HOME='/home/runner/work/_temp/d94b343c-bf2d-4099-9a7e-a8d25bec7913' before making global git config changes
+build	Checkout repository	2026-12-11T20:28:38.3678819Z Adding repository directory to the temporary git global config as a safe directory
+build	Checkout repository	2026-12-11T20:28:38.3680861Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/quadmiquel/quadmiquel
+build	Checkout repository	2026-12-11T20:28:38.3766931Z Deleting the contents of '/home/runner/work/quadmiquel/quadmiquel'
+build	Checkout repository	2026-12-11T20:28:38.3769523Z ##[group]Initializing the repository
+build	Checkout repository	2026-12-11T20:28:38.3773763Z [command]/usr/bin/git init /home/runner/work/quadmiquel/quadmiquel
+build	Checkout repository	2026-12-11T20:28:38.3842170Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Checkout repository	2026-12-11T20:28:38.3843859Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Checkout repository	2026-12-11T20:28:38.3845098Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Checkout repository	2026-12-11T20:28:38.3845780Z hint: call:
+build	Checkout repository	2026-12-11T20:28:38.3846124Z hint:
+build	Checkout repository	2026-12-11T20:28:38.3846684Z hint: 	git config --global init.defaultBranch <name>
+build	Checkout repository	2026-12-11T20:28:38.3847443Z hint:
+build	Checkout repository	2026-12-11T20:28:38.3847999Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Checkout repository	2026-12-11T20:28:38.3848859Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Checkout repository	2026-12-11T20:28:38.3849619Z hint:
+build	Checkout repository	2026-12-11T20:28:38.3850138Z hint: 	git branch -m <name>
+build	Checkout repository	2026-12-11T20:28:38.3851018Z hint:
+build	Checkout repository	2026-12-11T20:28:38.3851798Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Checkout repository	2026-12-11T20:28:38.3853129Z Initialized empty Git repository in /home/runner/work/quadmiquel/quadmiquel/.git/
+build	Checkout repository	2026-12-11T20:28:38.3863490Z [command]/usr/bin/git remote add origin https://github.com/id5463/quadmiquel
+build	Checkout repository	2026-12-11T20:28:38.3913082Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.3913872Z ##[group]Disabling automatic garbage collection
+build	Checkout repository	2026-12-11T20:28:38.3914459Z [command]/usr/bin/git config --local gc.auto 0
+build	Checkout repository	2026-12-11T20:28:38.3952091Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.3953153Z ##[group]Setting up auth
+build	Checkout repository	2026-12-11T20:28:38.3956849Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Checkout repository	2026-12-11T20:28:38.3988890Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Checkout repository	2026-12-11T20:28:38.4370992Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Checkout repository	2026-12-11T20:28:38.4396148Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Checkout repository	2026-12-11T20:28:38.4633672Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Checkout repository	2026-12-11T20:28:38.4663080Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Checkout repository	2026-12-11T20:28:38.4890616Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Checkout repository	2026-12-11T20:28:38.4926339Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.4927059Z ##[group]Fetching the repository
+build	Checkout repository	2026-12-11T20:28:38.4935345Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a020ca21c9b9e2dd21cd41e4a99c8b947c223105:refs/remotes/origin/main
+build	Checkout repository	2026-12-11T20:28:38.7669546Z From https://github.com/id5463/quadmiquel
+build	Checkout repository	2026-12-11T20:28:38.7671496Z  * [new ref]         a020ca21c9b9e2dd21cd41e4a99c8b947c223105 -> origin/main
+build	Checkout repository	2026-12-11T20:28:38.7674688Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.7675980Z ##[group]Determining the checkout info
+build	Checkout repository	2026-12-11T20:28:38.7677035Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.7679122Z [command]/usr/bin/git sparse-checkout disable
+build	Checkout repository	2026-12-11T20:28:38.7721075Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Checkout repository	2026-12-11T20:28:38.7748353Z ##[group]Checking out the ref
+build	Checkout repository	2026-12-11T20:28:38.7752089Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build	Checkout repository	2026-12-11T20:28:38.7820300Z Switched to a new branch 'main'
+build	Checkout repository	2026-12-11T20:28:38.7824353Z branch 'main' set up to track 'origin/main'.
+build	Checkout repository	2026-12-11T20:28:38.7829773Z ##[endgroup]
+build	Checkout repository	2026-12-11T20:28:38.7863595Z [command]/usr/bin/git log -1 --format=%H
+build	Checkout repository	2026-12-11T20:28:38.7883846Z a020ca21c9b9e2dd21cd41e4a99c8b947c223105
+build	Build Lean project	﻿2026-12-11T20:28:38.8776928Z ##[group]Run leanprover/lean-action@v1
+build	Build Lean project	2026-12-11T20:28:38.8777945Z with:
+build	Build Lean project	2026-12-11T20:28:38.8778676Z   auto-config: true
+build	Build Lean project	2026-12-11T20:28:38.8779628Z   build: default
+build	Build Lean project	2026-12-11T20:28:38.8780390Z   test: default
+build	Build Lean project	2026-12-11T20:28:38.8781256Z   lint: default
+build	Build Lean project	2026-12-11T20:28:38.8782016Z   mk_all-check: false
+build	Build Lean project	2026-12-11T20:28:38.8782839Z   use-mathlib-cache: auto
+build	Build Lean project	2026-12-11T20:28:38.8783736Z   check-reservoir-eligibility: false
+build	Build Lean project	2026-12-11T20:28:38.8784696Z   leanchecker: false
+build	Build Lean project	2026-12-11T20:28:38.8785492Z   lean4checker: false
+build	Build Lean project	2026-12-11T20:28:38.8786285Z   nanoda: false
+build	Build Lean project	2026-12-11T20:28:38.8787066Z   nanoda-allow-sorry: true
+build	Build Lean project	2026-12-11T20:28:38.8787937Z   axiom-audit: false
+build	Build Lean project	2026-12-11T20:28:38.8788927Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+build	Build Lean project	2026-12-11T20:28:38.8790080Z   use-github-cache: true
+build	Build Lean project	2026-12-11T20:28:38.8791142Z   lake-package-directory: .
+build	Build Lean project	2026-12-11T20:28:38.8792076Z   reinstall-transient-toolchain: false
+build	Build Lean project	2026-12-11T20:28:38.8793045Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:28:38.8865935Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+build	Build Lean project	2026-12-11T20:28:38.8926711Z ##[group]Run : Install Elan
+build	Build Lean project	2026-12-11T20:28:38.8927757Z ^[[36;1m: Install Elan^[[0m
+build	Build Lean project	2026-12-11T20:28:38.8928764Z ^[[36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh^[[0m
+build	Build Lean project	2026-12-11T20:28:38.8965974Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Build Lean project	2026-12-11T20:28:38.8967151Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:28:38.9079355Z ##[group]Elan Installation Output
+build	Build Lean project	2026-12-11T20:28:38.9546860Z info: downloading installer
+build	Build Lean project	2026-12-11T20:28:39.4256511Z info: downloading https://releases.lean-lang.org/lean4/v4.33.1/lean-4.33.1-linux.tar.zst
+build	Build Lean project	2026-12-11T20:28:45.6535611Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.33.1
+build	Build Lean project	2026-12-11T20:28:52.6230795Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+build	Build Lean project	2026-12-11T20:28:52.6589439Z Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+build	Build Lean project	2026-12-11T20:28:52.6624506Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:28:52.6624686Z 
+build	Build Lean project	2026-12-11T20:28:52.6643116Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=13777]
+build	Build Lean project	2026-12-11T20:28:52.6646634Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+build	Build Lean project	2026-12-11T20:28:52.8741568Z ##[group]Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25
+build	Build Lean project	2026-12-11T20:28:52.8741945Z with:
+build	Build Lean project	2026-12-11T20:28:52.8742126Z   path: ./.lake
+build	Build Lean project	2026-12-11T20:28:52.8742785Z   key: lake-Linux-X64-3000596d704f59b6df5e67c1632d260077e1b74e1b501dc4471251c10634bb8f-d28544c16a8e8ef08100e837866e3395790e45fa114d00f984bea9c82a9d3c75-a020ca21c9b9e2dd21cd41e4a99c8b947c223105
+build	Build Lean project	2026-12-11T20:28:52.8743836Z   restore-keys: lake-Linux-X64-3000596d704f59b6df5e67c1632d260077e1b74e1b501dc4471251c10634bb8f-d28544c16a8e8ef08100e837866e3395790e45fa114d00f984bea9c82a9d3c75
+build	Build Lean project	2026-12-11T20:28:52.8744420Z   enableCrossOsArchive: false
+build	Build Lean project	2026-12-11T20:28:52.8744631Z   fail-on-cache-miss: false
+build	Build Lean project	2026-12-11T20:28:52.8744855Z   lookup-only: false
+build	Build Lean project	2026-12-11T20:28:52.8745076Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:28:53.2451144Z Cache hit for restore-key: lake-Linux-X64-3000596d704f59b6df5e67c1632d260077e1b74e1b501dc4471251c10634bb8f-d28544c16a8e8ef08100e837866e3395790e45fa114d00f984bea9c82a9d3c75-d7c80e3714357331162b4acf28bd9bc823845b97
+build	Build Lean project	2026-12-11T20:28:54.5514146Z Received 8388608 of 2604856918 (0.3%), 8.0 MBs/sec
+build	Build Lean project	2026-12-11T20:28:55.5518706Z Received 146800640 of 2604856918 (5.6%), 70.0 MBs/sec
+build	Build Lean project	2026-12-11T20:28:56.5542861Z Received 327155712 of 2604856918 (12.6%), 104.0 MBs/sec
+build	Build Lean project	2026-12-11T20:28:57.5524403Z Received 524288000 of 2604856918 (20.1%), 125.0 MBs/sec
+build	Build Lean project	2026-12-11T20:28:58.5535201Z Received 679477248 of 2604856918 (26.1%), 129.5 MBs/sec
+build	Build Lean project	2026-12-11T20:28:59.5556471Z Received 855638016 of 2604856918 (32.8%), 135.9 MBs/sec
+build	Build Lean project	2026-12-11T20:29:00.5563434Z Received 1065353216 of 2604856918 (40.9%), 145.0 MBs/sec
+build	Build Lean project	2026-12-11T20:29:01.5567830Z Received 1224736768 of 2604856918 (47.0%), 145.9 MBs/sec
+build	Build Lean project	2026-12-11T20:29:02.5591565Z Received 1400897536 of 2604856918 (53.8%), 148.3 MBs/sec
+build	Build Lean project	2026-12-11T20:29:03.5577550Z Received 1598029824 of 2604856918 (61.3%), 152.3 MBs/sec
+build	Build Lean project	2026-12-11T20:29:04.5578979Z Received 1744830464 of 2604856918 (67.0%), 151.2 MBs/sec
+build	Build Lean project	2026-12-11T20:29:05.5611694Z Received 1941962752 of 2604856918 (74.6%), 154.3 MBs/sec
+build	Build Lean project	2026-12-11T20:29:06.5600943Z Received 2134900736 of 2604856918 (82.0%), 156.5 MBs/sec
+build	Build Lean project	2026-12-11T20:29:07.5599382Z Received 2290089984 of 2604856918 (87.9%), 155.9 MBs/sec
+build	Build Lean project	2026-12-11T20:29:08.5602811Z Received 2491416576 of 2604856918 (95.6%), 158.3 MBs/sec
+build	Build Lean project	2026-12-11T20:29:09.1362314Z Received 2604856918 of 2604856918 (100.0%), 159.4 MBs/sec
+build	Build Lean project	2026-12-11T20:29:09.1364652Z Cache Size: ~2484 MB (2604856918 B)
+build	Build Lean project	2026-12-11T20:29:09.1821062Z [command]/usr/bin/tar -xf /home/runner/work/_temp/0f77b9d0-eddf-4ed5-8e76-df0cb6fbd4a1/cache.tzst -P -C /home/runner/work/quadmiquel/quadmiquel --use-compress-program unzstd
+build	Build Lean project	2026-12-11T20:29:58.9266528Z Cache restored successfully
+build	Build Lean project	2026-12-11T20:29:59.0389696Z Cache restored from key: lake-Linux-X64-3000596d704f59b6df5e67c1632d260077e1b74e1b501dc4471251c10634bb8f-d28544c16a8e8ef08100e837866e3395790e45fa114d00f984bea9c82a9d3c75-d7c80e3714357331162b4acf28bd9bc823845b97
+build	Build Lean project	2026-12-11T20:29:59.0591158Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=success;conclusion=success;duration_ms=66394]
+build	Build Lean project	2026-12-11T20:29:59.0600709Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+build	Build Lean project	2026-12-11T20:29:59.0793971Z ##[group]Run : Configure Lean Action
+build	Build Lean project	2026-12-11T20:29:59.0794250Z ^[[36;1m: Configure Lean Action^[[0m
+build	Build Lean project	2026-12-11T20:29:59.0794492Z ^[[36;1m${GITHUB_ACTION_PATH}/scripts/config.sh^[[0m
+build	Build Lean project	2026-12-11T20:29:59.0835836Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Build Lean project	2026-12-11T20:29:59.0836128Z env:
+build	Build Lean project	2026-12-11T20:29:59.0836288Z   AUTO_CONFIG: true
+build	Build Lean project	2026-12-11T20:29:59.0836468Z   BUILD: default
+build	Build Lean project	2026-12-11T20:29:59.0836632Z   TEST: default
+build	Build Lean project	2026-12-11T20:29:59.0836827Z   LINT: default
+build	Build Lean project	2026-12-11T20:29:59.0837000Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:29:59.1201741Z ##[group]Configure lean-action
+build	Build Lean project	2026-12-11T20:29:59.1338624Z auto-config: true
+build	Build Lean project	2026-12-11T20:29:59.1338855Z     -> will run lake build
+build	Build Lean project	2026-12-11T20:29:59.5900273Z lake check-test failed -> will not run lake test
+build	Build Lean project	2026-12-11T20:29:59.6294102Z lake check-lint failed -> will not run lake lint
+build	Build Lean project	2026-12-11T20:29:59.6307638Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=570]
+build	Build Lean project	2026-12-11T20:29:59.6310831Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+build	Build Lean project	2026-12-11T20:29:59.6318812Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:29:59.6322014Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+build	Build Lean project	2026-12-11T20:29:59.6326353Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:29:59.6328687Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+build	Build Lean project	2026-12-11T20:29:59.6390583Z ##[group]Run : Detect Mathlib
+build	Build Lean project	2026-12-11T20:29:59.6390882Z ^[[36;1m: Detect Mathlib^[[0m
+build	Build Lean project	2026-12-11T20:29:59.6391151Z ^[[36;1m${GITHUB_ACTION_PATH}/scripts/detect_mathlib.sh^[[0m
+build	Build Lean project	2026-12-11T20:29:59.6420839Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Build Lean project	2026-12-11T20:29:59.6421127Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:29:59.6799180Z ##[group]Detect Mathlib Output
+build	Build Lean project	2026-12-11T20:29:59.6799601Z Trying to detect if project is downstream of Mathlib.
+build	Build Lean project	2026-12-11T20:29:59.6952496Z Detected Mathlib dependency in lake-manifest.json. Using Mathlib cache.
+build	Build Lean project	2026-12-11T20:29:59.6953367Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:29:59.6953519Z 
+build	Build Lean project	2026-12-11T20:29:59.6963427Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=success;conclusion=success;duration_ms=63]
+build	Build Lean project	2026-12-11T20:29:59.6965679Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+build	Build Lean project	2026-12-11T20:29:59.7351638Z ##[group]Run : Get Mathlib Cache
+build	Build Lean project	2026-12-11T20:29:59.7351907Z ^[[36;1m: Get Mathlib Cache^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7352355Z ^[[36;1mecho "::group::Mathlib Cache"^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7352693Z ^[[36;1m# Use cache.mathlib.org unless the workflow sets `MATHLIB_CACHE_GET_URL`.^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7353293Z ^[[36;1m# The cache client reads an empty value as a URL, so unset it to get the client's default.^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7353696Z ^[[36;1mif [ -z "${MATHLIB_CACHE_GET_URL+x}" ]; then^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7354205Z ^[[36;1m  export MATHLIB_CACHE_GET_URL="https://cache.mathlib.org/mathlib4"^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7354559Z ^[[36;1melif [ -z "$MATHLIB_CACHE_GET_URL" ]; then^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7354809Z ^[[36;1m  unset MATHLIB_CACHE_GET_URL^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7355019Z ^[[36;1mfi^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7355188Z ^[[36;1mlake exe cache get^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7355398Z ^[[36;1mecho "::endgroup::"^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7355598Z ^[[36;1mecho^[[0m
+build	Build Lean project	2026-12-11T20:29:59.7383929Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Build Lean project	2026-12-11T20:29:59.7384215Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:29:59.7429807Z ##[group]Mathlib Cache
+build	Build Lean project	2026-12-11T20:30:03.9996719Z Current branch: HEAD
+build	Build Lean project	2026-12-11T20:30:03.9997224Z Using cache from origin: (some leanprover-community/mathlib4)
+build	Build Lean project	2026-12-11T20:30:03.9998089Z Attempting to download 8690 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4
+build	Build Lean project	2026-12-11T20:30:04.0991479Z 
+build	Build Lean project	2026-12-11T20:30:04.2007124Z Downloaded: 25 file(s) [attempted 25/8690 = 0%, 100 KB/s], Decompressed: 0
+build	Build Lean project	2026-12-11T20:30:04.3005833Z Downloaded: 220 file(s) [attempted 220/8690 = 2%, 1911 KB/s], Decompressed: 0
+build	Build Lean project	2026-12-11T20:30:04.4018452Z Downloaded: 418 file(s) [attempted 418/8690 = 4%, 835 KB/s], Decompressed: 0
+build	Build Lean project	2026-12-11T20:30:04.5031305Z Downloaded: 581 file(s) [attempted 581/8690 = 6%, 139 KB/s], Decompressed: 572
+build	Build Lean project	2026-12-11T20:30:04.6150293Z Downloaded: 763 file(s) [attempted 763/8690 = 8%, 1470 KB/s], Decompressed: 744
+build	Build Lean project	2026-12-11T20:30:04.7148392Z Downloaded: 852 file(s) [attempted 852/8690 = 9%, 1571 KB/s], Decompressed: 847
+build	Build Lean project	2026-12-11T20:30:04.8151217Z Downloaded: 1064 file(s) [attempted 1064/8690 = 12%, 4785 KB/s], Decompressed: 1052
+build	Build Lean project	2026-12-11T20:30:04.9154179Z Downloaded: 1283 file(s) [attempted 1283/8690 = 14%, 859 KB/s], Decompressed: 1276
+build	Build Lean project	2026-12-11T20:30:05.0151783Z Downloaded: 1483 file(s) [attempted 1483/8690 = 17%, 4591 KB/s], Decompressed: 1458
+build	Build Lean project	2026-12-11T20:30:05.1161703Z Downloaded: 1669 file(s) [attempted 1669/8690 = 19%, 236 KB/s], Decompressed: 1656
+build	Build Lean project	2026-12-11T20:30:05.2208759Z Downloaded: 1845 file(s) [attempted 1845/8690 = 21%, 3890 KB/s], Decompressed: 1840
+build	Build Lean project	2026-12-11T20:30:05.3215343Z Downloaded: 2038 file(s) [attempted 2038/8690 = 23%, 3345 KB/s], Decompressed: 2020
+build	Build Lean project	2026-12-11T20:30:05.4229879Z Downloaded: 2150 file(s) [attempted 2150/8690 = 24%, 104 KB/s], Decompressed: 2147
+build	Build Lean project	2026-12-11T20:30:05.5236516Z Downloaded: 2320 file(s) [attempted 2320/8690 = 26%, 4654 KB/s], Decompressed: 2309
+build	Build Lean project	2026-12-11T20:30:05.6260635Z Downloaded: 2535 file(s) [attempted 2535/8690 = 29%, 1709 KB/s], Decompressed: 2523
+build	Build Lean project	2026-12-11T20:30:05.7256653Z Downloaded: 2807 file(s) [attempted 2807/8690 = 32%, 515 KB/s], Decompressed: 2805
+build	Build Lean project	2026-12-11T20:30:05.8256297Z Downloaded: 3066 file(s) [attempted 3066/8690 = 35%, 2312 KB/s], Decompressed: 3047
+build	Build Lean project	2026-12-11T20:30:05.9408026Z Downloaded: 3306 file(s) [attempted 3306/8690 = 38%, 5729 KB/s], Decompressed: 3287
+build	Build Lean project	2026-12-11T20:30:06.0394030Z Downloaded: 3502 file(s) [attempted 3502/8690 = 40%, 1235 KB/s], Decompressed: 3499
+build	Build Lean project	2026-12-11T20:30:06.1405497Z Downloaded: 3679 file(s) [attempted 3679/8690 = 42%, 1526 KB/s], Decompressed: 3662
+build	Build Lean project	2026-12-11T20:30:06.2419925Z Downloaded: 3893 file(s) [attempted 3893/8690 = 44%, 2673 KB/s], Decompressed: 3884
+build	Build Lean project	2026-12-11T20:30:06.3414070Z Downloaded: 4154 file(s) [attempted 4154/8690 = 47%, 4610 KB/s], Decompressed: 4139
+build	Build Lean project	2026-12-11T20:30:06.4419505Z Downloaded: 4408 file(s) [attempted 4408/8690 = 50%, 2962 KB/s], Decompressed: 4397
+build	Build Lean project	2026-12-11T20:30:06.5478721Z Downloaded: 4623 file(s) [attempted 4623/8690 = 53%, 1070 KB/s], Decompressed: 4618
+build	Build Lean project	2026-12-11T20:30:06.6473249Z Downloaded: 4823 file(s) [attempted 4823/8690 = 55%, 784 KB/s], Decompressed: 4818
+build	Build Lean project	2026-12-11T20:30:06.7478586Z Downloaded: 4930 file(s) [attempted 4930/8690 = 56%, 4633 KB/s], Decompressed: 4923
+build	Build Lean project	2026-12-11T20:30:06.9225748Z Downloaded: 5149 file(s) [attempted 5149/8690 = 59%, 871 KB/s], Decompressed: 5142
+build	Build Lean project	2026-12-11T20:30:07.0223003Z Downloaded: 5346 file(s) [attempted 5346/8690 = 61%, 282 KB/s], Decompressed: 5333
+build	Build Lean project	2026-12-11T20:30:07.1240653Z Downloaded: 5584 file(s) [attempted 5584/8690 = 64%, 661 KB/s], Decompressed: 5571
+build	Build Lean project	2026-12-11T20:30:07.2232605Z Downloaded: 5802 file(s) [attempted 5802/8690 = 66%, 1068 KB/s], Decompressed: 5797
+build	Build Lean project	2026-12-11T20:30:07.3240105Z Downloaded: 6058 file(s) [attempted 6058/8690 = 69%, 286 KB/s], Decompressed: 6044
+build	Build Lean project	2026-12-11T20:30:07.4233548Z Downloaded: 6214 file(s) [attempted 6214/8690 = 71%, 223 KB/s], Decompressed: 6207
+build	Build Lean project	2026-12-11T20:30:07.5238262Z Downloaded: 6431 file(s) [attempted 6431/8690 = 74%, 4196 KB/s], Decompressed: 6426
+build	Build Lean project	2026-12-11T20:30:07.6249568Z Downloaded: 6712 file(s) [attempted 6712/8690 = 77%, 4668 KB/s], Decompressed: 6701
+build	Build Lean project	2026-12-11T20:30:07.7258885Z Downloaded: 6969 file(s) [attempted 6969/8690 = 80%, 3191 KB/s], Decompressed: 6955
+build	Build Lean project	2026-12-11T20:30:07.8259440Z Downloaded: 7216 file(s) [attempted 7216/8690 = 83%, 794 KB/s], Decompressed: 7212
+build	Build Lean project	2026-12-11T20:30:07.9253993Z Downloaded: 7429 file(s) [attempted 7429/8690 = 85%, 1189 KB/s], Decompressed: 7421
+build	Build Lean project	2026-12-11T20:30:08.0255387Z Downloaded: 7554 file(s) [attempted 7554/8690 = 86%, 245 KB/s], Decompressed: 7551
+build	Build Lean project	2026-12-11T20:30:08.1272110Z Downloaded: 7718 file(s) [attempted 7718/8690 = 88%, 1668 KB/s], Decompressed: 7713
+build	Build Lean project	2026-12-11T20:30:08.2271875Z Downloaded: 7960 file(s) [attempted 7960/8690 = 91%, 909 KB/s], Decompressed: 7950
+build	Build Lean project	2026-12-11T20:30:08.3263663Z Downloaded: 8158 file(s) [attempted 8158/8690 = 93%, 540 KB/s], Decompressed: 8146
+build	Build Lean project	2026-12-11T20:30:08.4281450Z Downloaded: 8378 file(s) [attempted 8378/8690 = 96%, 603 KB/s], Decompressed: 8376
+build	Build Lean project	2026-12-11T20:30:08.4955475Z Downloaded: 8556 file(s) [attempted 8556/8690 = 98%, 1544 KB/s], Decompressed: 8550
+build	Build Lean project	2026-12-11T20:30:08.4956012Z Downloaded: 8690 file(s) [attempted 8690/8690 = 100%, 1544 KB/s], Decompressed: 8681
+build	Build Lean project	2026-12-11T20:30:09.1399495Z Decompressed 8690 file(s)
+build	Build Lean project	2026-12-11T20:30:09.1411126Z Already decompressed 8690 file(s)
+build	Build Lean project	2026-12-11T20:30:09.1763301Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:30:09.1763498Z 
+build	Build Lean project	2026-12-11T20:30:09.1772029Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=success;conclusion=success;duration_ms=9480]
+build	Build Lean project	2026-12-11T20:30:09.1783349Z ##[start-action display=build id5463/quadmiquel;id=__leanprover_lean-action.build]
+build	Build Lean project	2026-12-11T20:30:09.1800361Z ##[group]Run : Lake Build
+build	Build Lean project	2026-12-11T20:30:09.1800813Z ^[[36;1m: Lake Build^[[0m
+build	Build Lean project	2026-12-11T20:30:09.1801031Z ^[[36;1m${GITHUB_ACTION_PATH}/scripts/lake_build.sh^[[0m
+build	Build Lean project	2026-12-11T20:30:09.1830019Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Build Lean project	2026-12-11T20:30:09.1830299Z env:
+build	Build Lean project	2026-12-11T20:30:09.1830641Z   BUILD_ARGS: 
+build	Build Lean project	2026-12-11T20:30:09.1830818Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:30:09.1911274Z ##[group]Lake Build Output
+build	Build Lean project	2026-12-11T20:30:12.8139927Z ⚠ [8707/8718] Replayed QuadMiquel.Algebra
+build	Build Lean project	2026-12-11T20:30:12.8140763Z warning: QuadMiquel/Algebra.lean:110:18: Variable name `hK` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8141228Z 
+build	Build Lean project	2026-12-11T20:30:12.8141706Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8142343Z   [apply] _hK
+build	Build Lean project	2026-12-11T20:30:12.8142478Z 
+build	Build Lean project	2026-12-11T20:30:12.8142709Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8143303Z warning: QuadMiquel/Algebra.lean:114:18: Variable name `hK` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8143679Z 
+build	Build Lean project	2026-12-11T20:30:12.8144120Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8144729Z   [apply] _hK
+build	Build Lean project	2026-12-11T20:30:12.8144851Z 
+build	Build Lean project	2026-12-11T20:30:12.8145541Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8146132Z warning: QuadMiquel/Algebra.lean:242:15: Variable name `hK` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8146672Z 
+build	Build Lean project	2026-12-11T20:30:12.8147100Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8147703Z   [apply] _hK
+build	Build Lean project	2026-12-11T20:30:12.8147830Z 
+build	Build Lean project	2026-12-11T20:30:12.8148056Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8148643Z warning: QuadMiquel/Algebra.lean:242:40: Variable name `hD` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8149009Z 
+build	Build Lean project	2026-12-11T20:30:12.8149428Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8150025Z   [apply] _hD
+build	Build Lean project	2026-12-11T20:30:12.8150149Z 
+build	Build Lean project	2026-12-11T20:30:12.8150375Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8151108Z warning: QuadMiquel/Algebra.lean:243:38: Variable name `hu` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8151486Z 
+build	Build Lean project	2026-12-11T20:30:12.8151908Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8152513Z   [apply] _hu
+build	Build Lean project	2026-12-11T20:30:12.8152623Z 
+build	Build Lean project	2026-12-11T20:30:12.8152841Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8153401Z warning: QuadMiquel/Algebra.lean:243:64: Variable name `hv` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8153763Z 
+build	Build Lean project	2026-12-11T20:30:12.8154060Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8154548Z   [apply] _hv
+build	Build Lean project	2026-12-11T20:30:12.8154648Z 
+build	Build Lean project	2026-12-11T20:30:12.8154813Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8155242Z warning: QuadMiquel/Algebra.lean:250:15: Variable name `hK` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8155518Z 
+build	Build Lean project	2026-12-11T20:30:12.8155835Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8156276Z   [apply] _hK
+build	Build Lean project	2026-12-11T20:30:12.8156374Z 
+build	Build Lean project	2026-12-11T20:30:12.8156541Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8156970Z warning: QuadMiquel/Algebra.lean:250:40: Variable name `hD` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8157224Z 
+build	Build Lean project	2026-12-11T20:30:12.8157526Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8157950Z   [apply] _hD
+build	Build Lean project	2026-12-11T20:30:12.8158045Z 
+build	Build Lean project	2026-12-11T20:30:12.8158209Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8158641Z warning: QuadMiquel/Algebra.lean:251:38: Variable name `hu` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8158905Z 
+build	Build Lean project	2026-12-11T20:30:12.8159209Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8159638Z   [apply] _hu
+build	Build Lean project	2026-12-11T20:30:12.8159737Z 
+build	Build Lean project	2026-12-11T20:30:12.8159901Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8160351Z warning: QuadMiquel/Algebra.lean:251:64: Variable name `huv` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8160799Z 
+build	Build Lean project	2026-12-11T20:30:12.8161101Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8161532Z   [apply] _huv
+build	Build Lean project	2026-12-11T20:30:12.8161634Z 
+build	Build Lean project	2026-12-11T20:30:12.8161798Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8162379Z warning: QuadMiquel/Algebra.lean:258:15: Variable name `hK` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8162748Z 
+build	Build Lean project	2026-12-11T20:30:12.8163053Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8163484Z   [apply] _hK
+build	Build Lean project	2026-12-11T20:30:12.8163584Z 
+build	Build Lean project	2026-12-11T20:30:12.8163752Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8164171Z warning: QuadMiquel/Algebra.lean:258:40: Variable name `hD` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8164430Z 
+build	Build Lean project	2026-12-11T20:30:12.8164758Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8165195Z   [apply] _hD
+build	Build Lean project	2026-12-11T20:30:12.8165291Z 
+build	Build Lean project	2026-12-11T20:30:12.8165461Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8165891Z warning: QuadMiquel/Algebra.lean:259:38: Variable name `hu` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8166159Z 
+build	Build Lean project	2026-12-11T20:30:12.8166449Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8166890Z   [apply] _hu
+build	Build Lean project	2026-12-11T20:30:12.8166982Z 
+build	Build Lean project	2026-12-11T20:30:12.8167147Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8167558Z warning: QuadMiquel/Algebra.lean:260:5: Variable name `h4` is not explicitly referenced.
+build	Build Lean project	2026-12-11T20:30:12.8167815Z 
+build	Build Lean project	2026-12-11T20:30:12.8168109Z Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+build	Build Lean project	2026-12-11T20:30:12.8168533Z   [apply] _h4
+build	Build Lean project	2026-12-11T20:30:12.8168626Z 
+build	Build Lean project	2026-12-11T20:30:12.8168779Z Note: This linter can be disabled with `set_option linter.unusedVariables false`
+build	Build Lean project	2026-12-11T20:30:12.8169197Z ⚠ [8708/8718] Replayed QuadMiquel.Frame
+build	Build Lean project	2026-12-11T20:30:12.8169496Z warning: QuadMiquel/Frame.lean:65:6: this tactic is never executed
+build	Build Lean project	2026-12-11T20:30:12.8169707Z 
+build	Build Lean project	2026-12-11T20:30:12.8169883Z Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+build	Build Lean project	2026-12-11T20:30:12.8170372Z warning: QuadMiquel/Frame.lean:65:6: Unused tactic linter: `linear_combination (-d.re) * h` does nothing
+build	Build Lean project	2026-12-11T20:30:12.8170799Z 
+build	Build Lean project	2026-12-11T20:30:12.8170974Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+build	Build Lean project	2026-12-11T20:30:12.9565089Z Build completed successfully (8718 jobs).
+build	Build Lean project	2026-12-11T20:30:12.9905016Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:30:12.9905199Z 
+build	Build Lean project	2026-12-11T20:30:12.9915004Z ##[end-action id=__leanprover_lean-action.build;outcome=success;conclusion=success;duration_ms=3813]
+build	Build Lean project	2026-12-11T20:30:12.9919608Z ##[start-action display=test id5463/quadmiquel;id=__leanprover_lean-action.test]
+build	Build Lean project	2026-12-11T20:30:12.9923557Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:30:12.9925737Z ##[start-action display=lint id5463/quadmiquel;id=__leanprover_lean-action.lint]
+build	Build Lean project	2026-12-11T20:30:12.9929284Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:30:12.9931366Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+build	Build Lean project	2026-12-11T20:30:13.0881816Z ##[group]Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25
+build	Build Lean project	2026-12-11T20:30:13.0882156Z with:
+build	Build Lean project	2026-12-11T20:30:13.0882325Z   path: ./.lake
+build	Build Lean project	2026-12-11T20:30:13.0882986Z   key: lake-Linux-X64-3000596d704f59b6df5e67c1632d260077e1b74e1b501dc4471251c10634bb8f-d28544c16a8e8ef08100e837866e3395790e45fa114d00f984bea9c82a9d3c75-a020ca21c9b9e2dd21cd41e4a99c8b947c223105
+build	Build Lean project	2026-12-11T20:30:13.0883695Z   enableCrossOsArchive: false
+build	Build Lean project	2026-12-11T20:30:13.0883900Z ##[endgroup]
+build	Build Lean project	2026-12-11T20:30:13.2131634Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/quadmiquel/quadmiquel --files-from manifest.txt --use-compress-program zstdmt
+build	Build Lean project	2026-12-11T20:30:30.1513824Z Sent 0 of 2604123695 (0.0%), 0.0 MBs/sec
+build	Build Lean project	2026-12-11T20:30:31.1530031Z Sent 469762048 of 2604123695 (18.0%), 223.9 MBs/sec
+build	Build Lean project	2026-12-11T20:30:32.1561476Z Sent 536870912 of 2604123695 (20.6%), 170.6 MBs/sec
+build	Build Lean project	2026-12-11T20:30:33.1544322Z Sent 1073741824 of 2604123695 (41.2%), 255.8 MBs/sec
+build	Build Lean project	2026-12-11T20:30:34.1547314Z Sent 1610612736 of 2604123695 (61.8%), 307.0 MBs/sec
+build	Build Lean project	2026-12-11T20:30:35.1584887Z Sent 1946157056 of 2604123695 (74.7%), 309.2 MBs/sec
+build	Build Lean project	2026-12-11T20:30:36.1591632Z Sent 2147483648 of 2604123695 (82.5%), 292.4 MBs/sec
+build	Build Lean project	2026-12-11T20:30:36.8843451Z Sent 2604123695 of 2604123695 (100.0%), 321.2 MBs/sec
+build	Build Lean project	2026-12-11T20:30:37.3275421Z Cache saved with key: lake-Linux-X64-3000596d704f59b6df5e67c1632d260077e1b74e1b501dc4471251c10634bb8f-d28544c16a8e8ef08100e837866e3395790e45fa114d00f984bea9c82a9d3c75-a020ca21c9b9e2dd21cd41e4a99c8b947c223105
+build	Build Lean project	2026-12-11T20:30:37.3378238Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=success;conclusion=success;duration_ms=24344]
+build	Build Lean project	2026-12-11T20:30:37.3383784Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+build	Build Lean project	2026-12-11T20:30:37.3389996Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:30:37.3393600Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+build	Build Lean project	2026-12-11T20:30:37.3399473Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:30:37.3401851Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+build	Build Lean project	2026-12-11T20:30:37.3404770Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Build Lean project	2026-12-11T20:30:37.3406695Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+build	Build Lean project	2026-12-11T20:30:37.3409311Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Run gate verification	﻿2026-12-11T20:30:37.3665919Z ##[group]Run bash gate.sh
+build	Run gate verification	2026-12-11T20:30:37.3666167Z ^[[36;1mbash gate.sh^[[0m
+build	Run gate verification	2026-12-11T20:30:37.3707117Z shell: /usr/bin/bash -e {0}
+build	Run gate verification	2026-12-11T20:30:37.3707354Z ##[endgroup]
+build	Run gate verification	2026-12-11T20:30:41.6735669Z 
+build	Run gate verification	2026-12-11T20:30:41.6736346Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+build	Run gate verification	2026-12-11T20:30:41.6736736Z Build completed successfully (8718 jobs).
+build	Run gate verification	2026-12-11T20:30:50.0356309Z 'QuadMiquel.miquel' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0357165Z 'QuadMiquel.miquel_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0357894Z 'QuadMiquel.steiner_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0358654Z 'QuadMiquel.steiner_circle_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0359394Z 'QuadMiquel.simson' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0360066Z 'QuadMiquel.simson_cr' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0361033Z 'QuadMiquel.steiner_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0361802Z 'QuadMiquel.miquelPt_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0362548Z 'QuadMiquel.circ_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0363257Z 'QuadMiquel.feet_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0363958Z 'QuadMiquel.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0364622Z 'QuadMiquel.meet_mem_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0365329Z 'QuadMiquel.meet_mem_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0366020Z 'QuadMiquel.foot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0366696Z 'QuadMiquel.miquel_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0367523Z 'QuadMiquel.miq1' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0367928Z 'QuadMiquel.miq2' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0368348Z 'QuadMiquel.miq3' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0368741Z 'QuadMiquel.miq4' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0369151Z 'QuadMiquel.stein1' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0369565Z 'QuadMiquel.stein2' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0369959Z 'QuadMiquel.stein3' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0370362Z 'QuadMiquel.steinM' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0371142Z 'QuadMiquel.simF2' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0371758Z 'QuadMiquel.simF3' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0372369Z 'QuadMiquel.simF4' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0372956Z 'QuadMiquel.par34' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0373573Z 'QuadMiquel.circC_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0374195Z 'QuadMiquel.circC_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0374784Z 'QuadMiquel.circC_T3' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0375350Z 'QuadMiquel.circC_T4' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0375935Z 'QuadMiquel.solve_A34' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0376567Z 'QuadMiquel.carrier_eq_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0377233Z 'QuadMiquel.meet_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0378235Z 'QuadMiquel.circ_eq_circumcenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0378967Z 'QuadMiquel.ortho_eq_orthocenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0379738Z 'QuadMiquel.foot_eq_orthogonalProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0380644Z 'QuadMiquel.genPos_vertices_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0381346Z 'QuadMiquel.genPos_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0381971Z 'QuadMiquel.genPos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0382602Z 'QuadMiquel.miquelPt_ne_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0383244Z 'QuadMiquel.A12_not_on_circ' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0383916Z 'QuadMiquel.A12_not_mem_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0384613Z 'QuadMiquel.miquelPt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0385303Z 'QuadMiquel.miquelPt_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0385981Z 'QuadMiquel.simson_feet_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0386665Z 'QuadMiquel.ortho34_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0387390Z 'QuadMiquel.steiner_parallel_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0388137Z 'QuadMiquel.foot_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0388830Z 'QuadMiquel.foot_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0389378Z 'QuadMiquel.mem_line_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0390086Z 'QuadMiquel.steiner_parallel_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0390748Z 'QuadMiquel.orthocentres_not_all_eq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0391251Z 'QuadMiquel.ortho12_ne_of_eq34' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0391740Z 'QuadMiquel.steiner_parallel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0392251Z 'QuadMiquel.orthocentres_collinear'' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0392725Z 'QuadMiquel.ortho_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0393163Z 'QuadMiquel.dH14' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0393565Z 'QuadMiquel.dH24' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0393964Z 'QuadMiquel.par14' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0394377Z 'QuadMiquel.par24' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0394813Z 'QuadMiquel.parallel_of_real_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0395277Z 'QuadMiquel.l14b_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0395702Z 'QuadMiquel.l14b_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0396118Z 'QuadMiquel.l14b_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0396550Z 'QuadMiquel.l14b_genPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0396972Z 'QuadMiquel.l14b_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0397424Z 'QuadMiquel.l14b_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0397836Z 'QuadMiquel.l14b_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0398552Z 'QuadMiquel.l14b_orthocenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0399028Z 'QuadMiquel.l14b_circumcenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0399501Z 'QuadMiquel.l14b_mem_circumsphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0399969Z 'QuadMiquel.l14b_setupT' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0400518Z 'QuadMiquel.l14b_miquel' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0400985Z 'QuadMiquel.l14b_miquel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0401440Z 'QuadMiquel.l14b_parallel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0401888Z 'QuadMiquel.l14b_noconc' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0402329Z 'QuadMiquel.l14b_foot' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0402793Z 'QuadMiquel.l14_triangles_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0403261Z 'QuadMiquel.l14_miquel' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0403715Z 'QuadMiquel.l14_steiner_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0404165Z 'QuadMiquel.l14_simson' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0404640Z 'QuadMiquel.l14_steiner_parallel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0405107Z 'QuadMiquel.l14wbA_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0405550Z 'QuadMiquel.l14wbA_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0405982Z 'QuadMiquel.l14w_miquel' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0406432Z 'QuadMiquel.l14w_steiner_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0407193Z 'QuadMiquel.l14w_simson' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0407929Z 'QuadMiquel.l14w_steiner_parallel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0408715Z 'QuadMiquel.l14wbP_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0409375Z 'QuadMiquel.l14wbP_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0409835Z 'QuadMiquel.l14w_miquel_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0410317Z 'QuadMiquel.l14w_steiner_circle_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0411163Z 'QuadMiquel.l14w_simson_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0411977Z 'QuadMiquel.l14w_steiner_parallel_line_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0412972Z 'QuadMiquel.Classical.Configuration.vertex_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0414077Z 'QuadMiquel.Classical.Configuration.triangle_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0415022Z 'QuadMiquel.Classical.cov_E5_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0415815Z 'QuadMiquel.Classical.cov_E5_a_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0416594Z 'QuadMiquel.Classical.cov_E6_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0417371Z 'QuadMiquel.Classical.cov_E7_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0418090Z 'QuadMiquel.Classical.cov_E7_b_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0418578Z 'QuadMiquel.Classical.cov_E7_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0419229Z 'QuadMiquel.Classical.cov_E8_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0419723Z 'QuadMiquel.tritangentCenter_equidist' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0420297Z 'QuadMiquel.tritangentCenter_mem_steiner16Circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0421202Z 'QuadMiquel.steiner16_cospherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0421969Z 'QuadMiquel.tritangentCenter_on_two_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0422731Z 'QuadMiquel.steiner16_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0423441Z 'QuadMiquel.steiner16_axes_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0423973Z 'QuadMiquel.steiner16_familyA_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.0424504Z 'QuadMiquel.steiner16_familyB_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+build	Run gate verification	2026-12-11T20:30:50.4269780Z PASS (112 declarations, standard axioms only)
+build	Post Checkout repository	﻿2026-12-11T20:30:50.4520359Z Post job cleanup.
+build	Post Checkout repository	2026-12-11T20:30:50.5227611Z [command]/usr/bin/git version
+build	Post Checkout repository	2026-12-11T20:30:50.5266066Z git version 2.56.1
+build	Post Checkout repository	2026-12-11T20:30:50.5298571Z Temporarily overriding HOME='/home/runner/work/_temp/3100ae86-0725-4e81-ac9d-a94da0e6e4c5' before making global git config changes
+build	Post Checkout repository	2026-12-11T20:30:50.5299575Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Checkout repository	2026-12-11T20:30:50.5302909Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/quadmiquel/quadmiquel
+build	Post Checkout repository	2026-12-11T20:30:50.5337212Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Checkout repository	2026-12-11T20:30:50.5368149Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Checkout repository	2026-12-11T20:30:50.5647693Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Checkout repository	2026-12-11T20:30:50.5673572Z http.https://github.com/.extraheader
+build	Post Checkout repository	2026-12-11T20:30:50.5682398Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build	Post Checkout repository	2026-12-11T20:30:50.5718874Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Checkout repository	2026-12-11T20:30:50.5985069Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Checkout repository	2026-12-11T20:30:50.6023390Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	﻿2026-12-11T20:30:50.6427490Z Cleaning up orphan processes
+build	Complete job	2026-12-11T20:30:50.6796358Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
